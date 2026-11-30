@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CPC Christian Bookshop – Home v2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F3EC}
+a{color:#1F5C55}a:hover{color:#143E39}
+*{box-sizing:border-box}
+.deco{pointer-events:none}
+@media (max-width:1199px){.deco-wide{display:none}}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C2B28; background: #F6F3EC; min-height: 100vh">
+
+<!-- Utility bar -->
+<div style="background: #143E39; color: #EAF2EF; font-size: 13px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between">
+<span>Middle Abbey Street, Dublin 1 · Serving the city since 1978</span>
+<span>Christmas cards &amp; Advent calendars now in store</span>
+</div>
+</div>
+
+<!-- Header -->
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4DED2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1C2B28">
+<div style="width: 48px; height: 48px; border-radius: 12px; background: #1F5C55; display: flex; align-items: center; justify-content: center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F6F3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8h10"></path></svg>
+</div>
+<div style="display: flex; flex-direction: column">
+<span style="font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600; line-height: 1.1">Christian Publication Centre</span>
+<span style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6B66">CPC · Dublin</span>
+</div>
+</a>
+<form style="flex: 1 1 280px; display: flex; max-width: 460px" onSubmit="{{ noop }}">
+<label for="search" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Search the shop</label>
+<input id="search" type="search" placeholder="Search Bibles, books, cards, gifts…" style="flex: 1; min-width: 0; height: 46px; padding: 0 16px; border: 1px solid #CFC7B8; border-right: 0; border-radius: 10px 0 0 10px; font: inherit; font-size: 15px; background: #FBFAF6">
+<button type="submit" aria-label="Search" style="height: 46px; width: 52px; border: 0; border-radius: 0 10px 10px 0; background: #1F5C55; color: #FFF; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+</button>
+</form>
+<a href="#visit" style="margin-left: auto; display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 10px; border: 1px solid #1F5C55; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+Visit the shop</a>
+</div>
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 14px; display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px; font-weight: 500">
+<a href="#bibles" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Bibles</a>
+<a href="#featured" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Christian Books</a>
+<a href="#featured" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Fiction</a>
+<a href="#cards" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Cards</a>
+<a href="#cards" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Gifts</a>
+<a href="#cards" style="text-decoration: none; color: #A0442C; padding: 8px 0; font-weight: 600">Christmas</a>
+<a href="#services" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Services</a>
+<a href="#story" style="text-decoration: none; color: #1C2B28; padding: 8px 0">Our Story</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #1F5C55; font-weight: 600">A quiet space in the heart of Dublin</span>
+<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: clamp(40px, 5vw, 62px); line-height: 1.05; font-weight: 600">Bibles, books &amp; gifts for every season of faith</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #44544F; max-width: 520px">Step off busy Middle Abbey Street into a calm, welcoming bookshop. Since 1978 our friendly team has helped Dubliners find the right Bible, a good book, or the perfect card.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#bibles" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 12px; background: #1F5C55; color: #FFFFFF; text-decoration: none; font-weight: 600">Browse Bibles</a>
+<a href="#cards" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 12px; background: #FFFFFF; color: #1C2B28; border: 1px solid #CFC7B8; text-decoration: none; font-weight: 600">Shop Christmas cards</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 28px; font-size: 14px; color: #44544F; padding-top: 6px">
+<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Friendly, knowledgeable staff</span>
+<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Wide range of Bible translations</span>
+<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Cards for every occasion</span>
+</div>
+</div>
+<!-- Hero illustration: shelf of books -->
+<div aria-hidden="true" style="flex: 1 1 420px; min-width: 0; height: 420px; border-radius: 24px; background: #DCE7E2; position: relative; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; padding: 0 32px">
+<svg class="deco" width="320" height="260" viewBox="0 0 320 260" style="position: absolute; top: 0; right: 0; z-index: 0"><g stroke="#F2D9A6" stroke-width="3" stroke-linecap="round" opacity="0.9"><path d="M212 18V-10"></path><path d="M212 182v34"></path><path d="M130 100H96"></path><path d="M294 100h30"></path><path d="M154 42l-22-22"></path><path d="M270 158l24 24"></path><path d="M154 158l-24 24"></path><path d="M270 42l24-24"></path><path d="M180 24l-10-26"></path><path d="M244 24l10-26"></path><path d="M136 70l-28-10"></path><path d="M136 130l-28 12"></path></g></svg>
+<div style="position: absolute; top: 40px; right: 48px; width: 120px; height: 120px; border-radius: 60px; background: #F2D9A6; z-index: 1"></div>
+<div style="position: absolute; z-index: 2; top: 56px; left: 48px; padding: 14px 18px; border-radius: 14px; background: #FFFFFF; font-family: Fraunces, Georgia, serif; font-size: 18px; color: #1F5C55; max-width: 220px; line-height: 1.35">“Thy word is a lamp unto my feet.”<span style="display: block; font-family: Inter, sans-serif; font-size: 12px; color: #5B6B66; margin-top: 6px">Psalm 119:105, KJV</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px; position: relative; z-index: 1">
+<div style="width: 46px; height: 210px; background: #1F5C55; border-radius: 4px 4px 0 0"></div>
+<div style="width: 38px; height: 180px; background: #A0442C; border-radius: 4px 4px 0 0"></div>
+<div style="width: 54px; height: 236px; background: #2C3E50; border-radius: 4px 4px 0 0; display: flex; justify-content: center; padding-top: 24px"><div style="width: 22px; height: 3px; background: #E3B866"></div></div>
+<div style="width: 34px; height: 160px; background: #E3B866; border-radius: 4px 4px 0 0"></div>
+<div style="width: 48px; height: 200px; background: #6B4E8A; border-radius: 4px 4px 0 0"></div>
+<div style="width: 40px; height: 172px; background: #FFFFFF; border-radius: 4px 4px 0 0; border: 1px solid #CFC7B8"></div>
+<div style="width: 140px; height: 96px; background: #8C5A3C; border-radius: 6px; transform: rotate(-4deg); margin-left: 10px; display: flex; align-items: center; justify-content: center"><span style="font-family: Fraunces, Georgia, serif; color: #F2D9A6; font-size: 15px; letter-spacing: 0.1em">HOLY BIBLE</span></div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: #8C5A3C"></div>
+</div>
+</section>
+
+<div class="deco" aria-hidden="true" style="height: 150px; overflow: hidden; margin-top: -8px">
+<svg width="100%" height="150" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice" fill="none" stroke="#1F5C55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+<path d="M0 148H1440"></path>
+<path d="M120 34q6-6 12 0q6-6 12 0 M170 22q5-5 10 0q5-5 10 0 M1000 30q6-6 12 0q6-6 12 0"></path>
+<path d="M0 148V80h90v68 M90 148V70h80v78 M170 148V86h70v62 M240 148V64h96v84 M336 148V78h74v70 M410 148V90h60v58"></path>
+<path d="M35 148v-24a10 10 0 0 1 20 0v24 M120 148v-24a10 10 0 0 1 20 0v24 M195 148v-22a9 9 0 0 1 18 0v22 M278 148v-24a10 10 0 0 1 20 0v24 M363 148v-22a9 9 0 0 1 18 0v22 M430 148v-20a9 9 0 0 1 18 0v20"></path>
+<path d="M14 92h14v12H14z M62 92h14v12H62z M104 84h14v12h-14z M142 84h14v12h-14z M184 98h12v10h-12z M216 98h12v10h-12z M256 78h14v12h-14z M306 78h14v12h-14z M352 92h14v12h-14z M384 92h14v12h-14z"></path>
+<path d="M490 148V96h200v52 M520 96l70-26 70 26 M530 96v52 M552 96v52 M574 96v52 M596 96v52 M618 96v52 M640 96v52 M590 70V60"></path>
+<path d="M716 148L720 4l4 144"></path>
+<path d="M770 148v-24 M770 124a18 18 0 1 1 1 0 M830 148v-20 M830 128a14 14 0 1 1 1 0"></path>
+<path d="M890 112Q1035 62 1180 112 M890 122Q1035 76 1180 122 M920 106v10 M950 98v12 M980 92v12 M1010 88v12 M1040 87v12 M1070 89v12 M1100 93v12 M1130 99v11 M1160 106v10"></path>
+<path d="M980 92V64 M974 64h12 M1090 92V64 M1084 64h12"></path>
+<path d="M860 140q20-6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0"></path>
+<path d="M1230 148V100h210v48 M1310 100V82h50v18 M1310 82a25 25 0 0 1 50 0 M1335 57V43 M1250 100v48 M1280 100v48 M1390 100v48 M1420 100v48"></path>
+</svg>
+</div>
+
+<!-- Categories -->
+<section id="bibles" style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; margin-bottom: 24px"><h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600">Shop by category</h2><svg class="deco" aria-hidden="true" width="180" height="48" viewBox="0 0 180 48" fill="none" stroke="#1F5C55" stroke-width="1.8" stroke-linecap="round" opacity="0.55" style="flex: none"><path d="M6 40C60 34 112 30 174 8"></path><g fill="#DCE7E2"><ellipse cx="40" cy="30" rx="10" ry="4" transform="rotate(-30 40 30)"></ellipse><ellipse cx="52" cy="42" rx="10" ry="4" transform="rotate(20 52 42)"></ellipse><ellipse cx="80" cy="24" rx="10" ry="4" transform="rotate(-35 80 24)"></ellipse><ellipse cx="94" cy="38" rx="10" ry="4" transform="rotate(15 94 38)"></ellipse><ellipse cx="122" cy="16" rx="10" ry="4" transform="rotate(-40 122 16)"></ellipse><ellipse cx="136" cy="30" rx="10" ry="4" transform="rotate(10 136 30)"></ellipse><ellipse cx="160" cy="4" rx="9" ry="3.5" transform="rotate(-45 160 4)"></ellipse></g><circle cx="150" cy="20" r="3.5" fill="#1F5C55"></circle></svg></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px">
+<sc-for list="{{ categories }}" as="c" hint-placeholder-count="6">
+<a href="#featured" style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E4DED2; text-decoration: none; color: #1C2B28; min-height: 176px">
+<div style="width: 52px; height: 52px; border-radius: 14px; background: {{ c.bg }}; display: flex; align-items: center; justify-content: center; color: {{ c.fg }}">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ c.icon }}"></path></svg>
+</div>
+<span style="font-weight: 600; font-size: 17px">{{ c.name }}</span>
+<span style="font-size: 14px; color: #5B6B66; line-height: 1.45">{{ c.desc }}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- Featured with tabs -->
+<section id="featured" style="background: #FFFFFF; border-top: 1px solid #E4DED2; border-bottom: 1px solid #E4DED2; position: relative; overflow: hidden">
+<div class="deco" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0; width: calc((100% - 1200px) / 2); opacity: 0.18; color: #1F5C55"><svg width="100%" height="100%"><defs><pattern id="crossPatleft" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 12v16M14 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"></path></pattern></defs><rect width="100%" height="100%" fill="url(#crossPatleft)"></rect></svg></div>
+<div class="deco" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: 0; width: calc((100% - 1200px) / 2); opacity: 0.18; color: #1F5C55"><svg width="100%" height="100%"><defs><pattern id="crossPatright" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 12v16M14 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"></path></pattern></defs><rect width="100%" height="100%" fill="url(#crossPatright)"></rect></svg></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; position: relative">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end; margin-bottom: 28px">
+<div>
+<h2 style="margin: 0 0 6px; font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600">Staff picks this month</h2>
+<p style="margin: 0; color: #5B6B66; font-size: 16px">Chosen by the team behind the counter on Middle Abbey Street.</p>
+</div>
+<div role="tablist" aria-label="Product type" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+<button type="button" role="tab" aria-selected="{{ t.active }}" onClick="{{ t.pick }}" style="height: 44px; padding: 0 20px; border-radius: 22px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; {{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="4">
+<article style="display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; background: #F1ECE2; display: flex; align-items: center; justify-content: center; padding: 28px">
+<div style="width: 72%; height: 100%; border-radius: 4px 10px 10px 4px; background: {{ p.cover }}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; text-align: center; border-left: 8px solid rgba(0,0,0,0.18)">
+<div style="width: 28px; height: 2px; background: {{ p.trim }}"></div>
+<span style="font-family: Fraunces, Georgia, serif; color: {{ p.trim }}; font-size: 17px; line-height: 1.2">{{ p.coverText }}</span>
+<div style="width: 28px; height: 2px; background: {{ p.trim }}"></div>
+</div>
+</div>
+<span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #1F5C55; font-weight: 600">{{ p.kind }}</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">{{ p.title }}</h3>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto">
+<span style="font-weight: 600; color: #44544F">[PRICE]</span>
+<a href="#visit" style="font-size: 14px; font-weight: 600">Reserve in store →</a>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- Cards & gifts -->
+<section id="cards" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600">Cards &amp; gifts</h2>
+<p style="margin: 0; color: #5B6B66; font-size: 16px">Visitors love our card wall — something thoughtful for every milestone.</p>
+</div>
+<a href="#visit" style="grid-column: 1 / -1; min-height: 300px; border-radius: 22px; background: #7E2F22; color: #FBEEE3; text-decoration: none; padding: 36px; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; position: relative; overflow: hidden">
+<div class="deco deco-wide" aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; width: 50%">
+<svg width="100%" height="100%" viewBox="0 0 600 300" preserveAspectRatio="xMaxYMax slice">
+<g fill="#F2D9A6"><circle cx="60" cy="40" r="1.6"></circle><circle cx="130" cy="90" r="1.2"></circle><circle cx="200" cy="30" r="1.8"></circle><circle cx="250" cy="120" r="1.2"></circle><circle cx="320" cy="60" r="1.5"></circle><circle cx="520" cy="40" r="1.8"></circle><circle cx="560" cy="120" r="1.2"></circle><circle cx="470" cy="150" r="1.4"></circle><circle cx="100" cy="150" r="1.3"></circle><circle cx="370" cy="20" r="1.2"></circle></g>
+<g stroke="#E3B866" stroke-width="1.5" opacity="0.5"><path d="M420 70L330 250"></path><path d="M420 70L520 250"></path></g>
+<path d="M420 30l7 33 33 7-33 7-7 33-7-33-33-7 33-7z" fill="#F2D9A6"></path>
+<path d="M0 300V250C80 220 170 235 250 255C340 225 450 215 600 240V300z" fill="#6A271C"></path>
+<path d="M120 300V272C220 250 330 262 420 280C480 266 540 262 600 268V300z" fill="#5A2118"></path>
+<path d="M370 280V246l32-26 32 26V280z" fill="#3E1610"></path><path d="M392 280v-18h20v18" fill="#E3B866"></path>
+<g fill="#1F5C55"><path d="M500 282l20-50 20 50z"></path><path d="M540 282l16-38 16 38z"></path><path d="M60 278l14-34 14 34z"></path></g>
+</svg>
+</div>
+<span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: #F2D9A6; position: relative">Seasonal</span>
+<span style="font-family: Fraunces, Georgia, serif; font-size: 36px; line-height: 1.1; max-width: 420px; position: relative">Christmas cards, Advent calendars &amp; nativity sets</span>
+<span style="font-weight: 600; position: relative">See what’s in store →</span>
+</a>
+<sc-for list="{{ gifts }}" as="g" hint-placeholder-count="4">
+<a href="#visit" style="border-radius: 22px; background: {{ g.bg }}; color: #1C2B28; text-decoration: none; padding: 28px; display: flex; flex-direction: column; gap: 10px; min-height: 200px">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1C2B28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ g.icon }}"></path></svg>
+<span style="font-family: Fraunces, Georgia, serif; font-size: 23px; margin-top: auto">{{ g.name }}</span>
+<span style="font-size: 14px; color: #44544F; line-height: 1.45">{{ g.desc }}</span>
+</a>
+</sc-for>
+</section>
+
+<!-- Services -->
+<section id="services" style="background: #143E39; color: #EAF2EF; position: relative; overflow: hidden">
+<div class="deco" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0; width: calc((100% - 1200px) / 2); opacity: 0.22; color: #E3B866"><svg width="100%" height="100%"><defs><pattern id="diaPatleft" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 4L36 20 20 36 4 20z M20 12L28 20 20 28 12 20z" stroke="currentColor" stroke-width="1.5" fill="none"></path></pattern></defs><rect width="100%" height="100%" fill="url(#diaPatleft)"></rect></svg></div>
+<div class="deco" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: 0; width: calc((100% - 1200px) / 2); opacity: 0.22; color: #E3B866"><svg width="100%" height="100%"><defs><pattern id="diaPatright" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 4L36 20 20 36 4 20z M20 12L28 20 20 28 12 20z" stroke="currentColor" stroke-width="1.5" fill="none"></path></pattern></defs><rect width="100%" height="100%" fill="url(#diaPatright)"></rect></svg></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; position: relative">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; margin-bottom: 32px"><div><h2 style="margin: 0 0 8px; font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600; color: #FFFFFF">How we can help</h2>
+<p style="margin: 0; font-size: 16px; color: #BFD3CD">Not sure where to start? Ask us — that’s what we’re here for.</p></div><svg class="deco" aria-hidden="true" width="170" height="100" viewBox="0 0 170 100" fill="none" stroke="#E3B866" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" style="flex: none"><path d="M14 62C36 44 74 40 102 50C120 56 138 54 156 44C150 62 132 72 110 74C88 76 64 84 44 96"></path><path d="M66 52C72 24 96 8 128 6C116 22 110 36 102 50"></path><path d="M156 44l10-4-8 9"></path><path d="M150 50c4 6 2 12-4 16 M146 58l8-2"></path><circle cx="146" cy="46" r="1.5" fill="#E3B866"></circle></svg></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
+<div style="border: 1px solid #2D5C55; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px; background: #19473F">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E3B866" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ s.icon }}"></path></svg>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #FFFFFF">{{ s.name }}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9DBD5">{{ s.desc }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- Story -->
+<section id="story" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div aria-hidden="true" style="flex: 1 1 380px; min-height: 340px; border-radius: 24px; background: #E9E1D1; display: flex; align-items: center; justify-content: center; padding: 32px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%">
+<svg width="100%" height="300" viewBox="0 0 380 300" style="max-width: 360px">
+<path d="M70 296V140a120 120 0 0 1 240 0v156z" fill="#8C5A3C"></path>
+<path d="M84 290V142a106 106 0 0 1 212 0v148z" fill="#1F5C55"></path>
+<g stroke="#8C5A3C" stroke-width="5"><path d="M190 36v254"></path><path d="M137 58v232"></path><path d="M243 58v232"></path><path d="M84 200h212"></path></g>
+<path d="M137 200V120h53V58c-30 4-50 20-53 62z" fill="#2E7A70"></path>
+<path d="M243 200V120h-53V58c30 4 50 20 53 62z" fill="#E3B866"></path>
+<path d="M84 200V142c0-30 20-60 53-84v142z" fill="#6B4E8A"></path>
+<path d="M296 200V142c0-30-20-60-53-84v142z" fill="#A0442C"></path>
+<path d="M84 290V200h53v90z M243 290V200h53v90z" fill="#2C3E50"></path>
+<path d="M137 290V200h106v90z" fill="#DCE7E2"></path>
+<circle cx="190" cy="128" r="34" fill="#F2D9A6" stroke="#8C5A3C" stroke-width="5"></circle>
+<path d="M190 106v44M174 122h32" stroke="#7E2F22" stroke-width="5" stroke-linecap="round"></path>
+<path d="M150 260c14-20 26-30 40-30s26 10 40 30" fill="none" stroke="#1F5C55" stroke-width="3"></path>
+</svg>
+<div style="font-size: 12px; color: #5B6B66; letter-spacing: 0.12em">MIDDLE ABBEY STREET · EST. 1978</div>
+</div>
+</div>
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #1F5C55; font-weight: 600">Our story</span>
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 38px; line-height: 1.12; font-weight: 600">Nearly fifty years on Middle Abbey Street</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #44544F">CPC opened its doors in 1978 in a building with an unexpected past — it was once the headquarters of PJ Tom Martins, a major Dublin betting office. Through economic ups and downs and years of city-centre construction, the shop has stayed open and stayed itself.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #44544F">Today it remains what visitors describe most often: a quiet, welcoming retreat from the bustle of town, with staff who are glad to help.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; padding-top: 8px">
+<div><div style="font-family: Fraunces, Georgia, serif; font-size: 36px; color: #1F5C55">1978</div><div style="font-size: 14px; color: #5B6B66">Opened on Middle Abbey St</div></div>
+<div><div style="font-family: Fraunces, Georgia, serif; font-size: 36px; color: #1F5C55">Dublin 1</div><div style="font-size: 14px; color: #5B6B66">Right in the city centre</div></div>
+</div>
+</div>
+</section>
+
+<!-- What visitors say (themes, not invented quotes) -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px">
+<div style="background: #FFFFFF; border: 1px solid #E4DED2; border-radius: 24px; padding: 36px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; flex: 1 1 260px">What visitors mention most</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; flex: 2 1 480px">
+<span style="padding: 12px 18px; border-radius: 999px; background: #DCE7E2; font-weight: 500">Friendly, helpful staff</span>
+<span style="padding: 12px 18px; border-radius: 999px; background: #F2E6CC; font-weight: 500">Great variety of Bibles</span>
+<span style="padding: 12px 18px; border-radius: 999px; background: #F3DCD5; font-weight: 500">Cards for every occasion</span>
+<span style="padding: 12px 18px; border-radius: 999px; background: #E6E0EE; font-weight: 500">A calm, quiet space</span>
+</div>
+<a href="[GOOGLE REVIEWS LINK]" style="font-weight: 600">Read our reviews →</a>
+</div>
+</section>
+
+<!-- Visit -->
+<section id="visit" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+<div style="background: #1F5C55; color: #EAF2EF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 34px; color: #FFFFFF; font-weight: 600">Visit us</h2>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #F2D9A6">Address</span><span style="font-size: 17px">[STREET NO.] Middle Abbey Street, Dublin 1</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #F2D9A6">Opening hours</span><span style="font-size: 17px; white-space: pre-line">Mon–Sat: [HOURS]
+Sun: [HOURS]</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #F2D9A6">Get in touch</span><span style="font-size: 17px">[PHONE] · [EMAIL]</span></div>
+<p style="margin: 0; font-size: 15px; color: #C9DBD5; line-height: 1.55">A short walk from O’Connell Street and the Abbey Street Luas stop.</p>
+<a href="[DIRECTIONS LINK]" style="align-self: flex-start; display: inline-flex; align-items: center; height: 50px; padding: 0 24px; border-radius: 12px; background: #F2D9A6; color: #143E39; text-decoration: none; font-weight: 600">Get directions</a>
+</div>
+<div aria-label="Map placeholder" role="img" style="border-radius: 24px; min-height: 380px; background: #E4E9E3; border: 1px solid #D3DAD2; position: relative; overflow: hidden">
+<div style="position: absolute; left: 0; right: 0; top: 46%; height: 26px; background: #FFFFFF"></div>
+<div style="position: absolute; top: 0; bottom: 0; left: 30%; width: 34px; background: #FFFFFF"></div>
+<div style="position: absolute; top: 0; bottom: 0; left: 72%; width: 18px; background: #FFFFFF"></div>
+<svg class="deco" aria-hidden="true" width="100%" height="40" viewBox="0 0 600 40" preserveAspectRatio="none" style="position: absolute; left: 0; top: 70%"><path d="M0 18C80 8 160 30 240 20S420 6 600 22V40H0z" fill="#B9D3DC"></path></svg>
+<span style="position: absolute; left: 8%; top: calc(70% + 44px); font-size: 12px; color: #3E6B7A; font-style: italic">River Liffey</span>
+<span style="position: absolute; left: 36%; top: calc(46% + 4px); font-size: 12px; color: #5B6B66">Middle Abbey St</span>
+<span style="position: absolute; left: calc(30% + 6px); top: 18px; font-size: 12px; color: #5B6B66; writing-mode: vertical-rl">O’Connell St</span>
+<div style="position: absolute; left: 54%; top: calc(46% - 50px); display: flex; flex-direction: column; align-items: center">
+<div style="background: #1F5C55; color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 6px 10px; border-radius: 8px">CPC</div>
+<div style="width: 2px; height: 18px; background: #1F5C55"></div>
+</div>
+<span style="position: absolute; right: 16px; bottom: 14px; font-size: 12px; color: #5B6B66">[EMBED GOOGLE MAP]</span>
+</div>
+</section>
+
+<!-- Newsletter -->
+<section style="background: #F2E6CC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<svg class="deco" aria-hidden="true" width="84" height="64" viewBox="0 0 84 64" fill="none" stroke="#7A5517" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M42 14C32 6 16 4 4 8v46c12-4 28-2 38 6c10-8 26-10 38-6V8C68 4 52 6 42 14z"></path><path d="M42 14v46"></path><path d="M12 20c8-2 16-1 22 2 M12 30c8-2 16-1 22 2 M50 22c6-3 14-4 22-2 M50 32c6-3 14-4 22-2"></path><path d="M58 4l4 8 4-8"></path></svg>
+<div style="flex: 1 1 300px">
+<h2 style="margin: 0 0 6px; font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600">New arrivals &amp; seasonal news</h2>
+<p style="margin: 0; color: #44544F">An occasional email when new Bibles, books or seasonal cards come in.</p>
+</div>
+<form style="flex: 1 1 380px; display: flex; flex-wrap: wrap; gap: 10px" onSubmit="{{ noop }}">
+<label for="email" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Email address</label>
+<input id="email" type="email" placeholder="Your email address" style="flex: 1 1 220px; height: 50px; padding: 0 16px; border-radius: 12px; border: 1px solid #CFC7B8; font: inherit; background: #FFFFFF">
+<button type="submit" style="height: 50px; padding: 0 24px; border-radius: 12px; border: 0; background: #143E39; color: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Sign up</button>
+</form>
+</div>
+</section>
+
+<!-- Footer -->
+<footer style="background: #1C2B28; color: #BFCBC7; font-size: 14px; padding-top: 14px">
+<div class="deco" aria-hidden="true" style="height: 28px; color: #E3B866; opacity: 0.45"><svg width="100%" height="28"><defs><pattern id="leafPat" width="40" height="28" patternUnits="userSpaceOnUse"><path d="M0 14C10 14 14 6 24 6 M24 6c4 4 4 10 0 14c-4-4-4-10 0-14z M40 14c-8 0-12 8-16 8" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"></path></pattern></defs><rect width="100%" height="28" fill="url(#leafPat)"></rect></svg></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: Fraunces, Georgia, serif; font-size: 20px; color: #FFFFFF">CPC</span><span>Christian Publication Centre<br>Middle Abbey Street, Dublin 1</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="color: #FFFFFF; font-weight: 600">Shop</span><a href="#bibles" style="color: #BFCBC7">Bibles</a><a href="#featured" style="color: #BFCBC7">Books &amp; fiction</a><a href="#cards" style="color: #BFCBC7">Cards &amp; gifts</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="color: #FFFFFF; font-weight: 600">About</span><a href="#story" style="color: #BFCBC7">Our story</a><a href="#services" style="color: #BFCBC7">Services</a><a href="#visit" style="color: #BFCBC7">Visit &amp; contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="color: #FFFFFF; font-weight: 600">Follow</span><a href="[FACEBOOK]" style="color: #BFCBC7">Facebook</a><a href="[INSTAGRAM]" style="color: #BFCBC7">Instagram</a></div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px 32px; border-top: 1px solid #33443F; font-size: 13px">© Christian Publication Centre, Dublin. Website mockup · v2.</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 'bibles' }; }
+  renderVals() {
+    const tab = this.state.tab;
+    const catalog = {
+      bibles: [
+        { kind: 'Study Bible', title: 'NIV Study Bible, hardback', cover: '#1F5C55', trim: '#F2D9A6', coverText: 'Study Bible' },
+        { kind: 'Amplified', title: 'Amplified Bible, large print', cover: '#2C3E50', trim: '#E3B866', coverText: 'Amplified Bible' },
+        { kind: 'Journaling', title: 'ESV Journaling Bible', cover: '#E9DCC4', trim: '#7E2F22', coverText: 'Journaling Bible' },
+        { kind: 'Gift Bible', title: 'KJV Gift & Award Bible', cover: '#7E2F22', trim: '#F2D9A6', coverText: 'Holy Bible' }
+      ],
+      books: [
+        { kind: 'Devotional', title: '[DEVOTIONAL TITLE]', cover: '#E3B866', trim: '#1C2B28', coverText: 'Daily Devotions' },
+        { kind: 'Prayer', title: '[PRAYER BOOK TITLE]', cover: '#6B4E8A', trim: '#F6F3EC', coverText: 'On Prayer' },
+        { kind: 'Christian Living', title: '[CHRISTIAN LIVING TITLE]', cover: '#DCE7E2', trim: '#143E39', coverText: 'Living Faith' },
+        { kind: 'Children', title: '[CHILDREN’S BIBLE TITLE]', cover: '#F3B7A0', trim: '#1C2B28', coverText: 'Bible Stories' }
+      ],
+      fiction: [
+        { kind: 'Historical', title: '[NOVEL TITLE]', cover: '#8C5A3C', trim: '#F2D9A6', coverText: 'A Novel' },
+        { kind: 'Romance', title: '[NOVEL TITLE]', cover: '#C98B8B', trim: '#FFFFFF', coverText: 'A Novel' },
+        { kind: 'Suspense', title: '[NOVEL TITLE]', cover: '#2C3E50', trim: '#DCE7E2', coverText: 'A Novel' },
+        { kind: 'Young Adult', title: '[NOVEL TITLE]', cover: '#2E7A70', trim: '#F6F3EC', coverText: 'A Novel' }
+      ]
+    };
+    const labels = { bibles: 'Bibles', books: 'Non-fiction', fiction: 'Fiction' };
+    const tabs = Object.keys(labels).map((k) => ({
+      label: labels[k], active: k === tab ? 'true' : 'false',
+      style: k === tab ? 'background:#1F5C55;color:#FFFFFF;border:1px solid #1F5C55' : 'background:#FFFFFF;color:#1C2B28;border:1px solid #CFC7B8',
+      pick: () => this.setState({ tab: k })
+    }));
+    const book = 'M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5';
+    return {
+      noop: (e) => { e && e.preventDefault && e.preventDefault(); },
+      tabs, products: catalog[tab],
+      categories: [
+        { name: 'Bibles', desc: 'Study, amplified, gift & large print', bg: '#DCE7E2', fg: '#1F5C55', icon: book },
+        { name: 'Christian Books', desc: 'Devotionals, theology & Christian living', bg: '#F2E6CC', fg: '#7A5517', icon: 'M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z' },
+        { name: 'Christian Fiction', desc: 'Stories of faith for every reader', bg: '#E6E0EE', fg: '#5B3F7A', icon: 'M12 20h9 M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z' },
+        { name: 'Occasion Cards', desc: 'Birthdays, sympathy, weddings & more', bg: '#F3DCD5', fg: '#7E2F22', icon: 'M3 5h18v14H3z M3 7l9 6 9-6' },
+        { name: 'Religious Gifts', desc: 'Crosses, plaques, candles & keepsakes', bg: '#DCE7E2', fg: '#1F5C55', icon: 'M20 12v10H4V12 M2 7h20v5H2z M12 22V7 M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z' },
+        { name: 'Children', desc: 'Kids’ Bibles, story books & gifts', bg: '#F2E6CC', fg: '#7A5517', icon: 'M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z' }
+      ],
+      gifts: [
+        { name: 'Occasion cards', desc: 'Baptism, Communion, Confirmation, weddings, sympathy & birthdays.', bg: '#F3DCD5', icon: 'M3 5h18v14H3z M3 7l9 6 9-6' },
+        { name: 'Religious gifts', desc: 'Crosses, rosaries, plaques and keepsakes to treasure.', bg: '#DCE7E2', icon: 'M12 2v20 M6 8h12' },
+        { name: 'Candles & home', desc: 'Prayer candles, verse prints and quiet-corner pieces.', bg: '#F2E6CC', icon: 'M12 2c2 3 2 5 0 6-2-1-2-3 0-6z M9 10h6v12H9z' },
+        { name: 'Gift Bibles', desc: 'Beautiful editions for milestones and new believers.', bg: '#E6E0EE', icon: book }
+      ],
+      services: [
+        { name: 'Help choosing a Bible', desc: 'Compare translations, sizes and study features with our staff before you buy.', icon: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z' },
+        { name: 'Special orders', desc: '[CONFIRM] Can’t see a title? We can try to order it in for you.', icon: 'M21 8l-9-5-9 5v8l9 5 9-5z M3 8l9 5 9-5 M12 13v8' },
+        { name: 'Church & group orders', desc: '[CONFIRM] Bibles, study guides and cards in bulk for parishes and groups.', icon: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M23 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8' },
+        { name: 'Reserve & collect', desc: '[CONFIRM] Phone or email ahead and we’ll set items aside for you.', icon: 'M12 8v4l3 2 M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
